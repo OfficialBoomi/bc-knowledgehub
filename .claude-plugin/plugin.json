@@ -1,7 +1,7 @@
 {
   "name": "bc-knowledgehub",
   "description": "Operates Boomi Knowledge Hub — repositories, knowledge bases, sources, schema mappings, ingestion jobs and retrieval search — and builds knowledge bases from source systems through Boomi Data Integration flows. Pairs with the boomi-bdi skill.",
-  "version": "0.1.28",
+  "version": "0.1.34",
   "author": {
     "name": "Boomi"
   }
